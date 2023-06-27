@@ -1,5 +1,7 @@
 # minirt wiki
 ## 일정
+- 2023-06-27 (화)
+
 ## Commit Convention
 > '태그: 제목'의 형식으로 작성한다.
 
