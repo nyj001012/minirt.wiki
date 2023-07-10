@@ -76,6 +76,10 @@
 - yena: 프로젝트 초기 세팅(구조체, 유틸 파일 등등), 평면
 - jihyeole: 파싱 전체
 
+### 2주차
+- yena: 원기둥 구현
+- jihyeole: 평면 구현
+
 ## Commit Convention
 > '태그: 제목'의 형식으로 작성한다.
 
